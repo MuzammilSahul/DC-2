@@ -51,6 +51,9 @@ print(f"Redudancy is : {red}")
 print(f"Variance is : {var}")2
 ```
 ## CALCULATION:
+<img width="1126" height="1029" alt="WhatsApp Image 2026-05-13 at 11 33 16" src="https://github.com/user-attachments/assets/63d03297-0051-46bf-81f0-eed380c78c03" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-05-13 at 11 33 54" src="https://github.com/user-attachments/assets/8743c757-455a-4add-8500-19fb163250a8" />
+<img width="773" height="1280" alt="WhatsApp Image 2026-05-13 at 11 34 20" src="https://github.com/user-attachments/assets/fa5965cb-02d6-41f8-946d-2c8ca0383a78" />
 <img width="1280" height="925" alt="WhatsApp Image 2026-05-13 at 11 34 33" src="https://github.com/user-attachments/assets/89f405c3-bc2f-4213-b4d1-28e1aff9eeb5" />
 
 
